@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+review/
+*.json
+*.pdf
+*.png
+*.zip
+*.[sS][lL][dD]*
+*.step
+*.STEP
+*.stp
+*.dwg
+*.dxf
+*.log

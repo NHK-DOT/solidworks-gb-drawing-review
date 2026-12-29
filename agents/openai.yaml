@@ -1,0 +1,4 @@
+interface:
+  display_name: "机械工程图重排与审图"
+  short_description: "按装配关系重排原生工程图，核对尺寸、公差、剖视和导出质量"
+  default_prompt: "用 $solidworks-gb-drawing-review 复核这套 SOLIDWORKS 工程图，并在副本中改进视图和标注。"
